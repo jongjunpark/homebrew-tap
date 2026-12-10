@@ -1,6 +1,6 @@
 cask "session-board" do
-  version "0.3.20"
-  sha256 "95d69ee8802fb1eaaf9a329193567c29402ee0c080fb85b8dc74bda5e426fb89"
+  version "0.3.21"
+  sha256 "f3c984f51b8e473114767761bd4242b1496e0a2d97d5948dcd57b96a8f4777a2"
 
   url "https://github.com/jongjunpark/session-board/releases/download/v#{version}/SessionBoard.zip"
   name "SessionBoard"
